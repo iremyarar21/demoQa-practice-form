@@ -1,0 +1,138 @@
+[
+
+  {
+    "key": "FirstNameInput",
+    "value": "#firstName",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "LastNameInput",
+    "value": "#lastName",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "EmailInput",
+    "value": "#userEmail",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "GenderMale",
+    "value": "#gender-radio-1",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "GenderFemale",
+    "value": "#gender-radio-2",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "GenderOther",
+    "value": "#gender-radio-3",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "MobileInput",
+    "value": "#userNumber",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "DateOfBirthInput",
+    "value": "#dateOfBirthInput",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "SubjectsInput",
+    "value": "#subjectsContainer",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "HobbiesSports",
+    "value": "#hobbies-checkbox-1",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "HobbiesReading",
+    "value": "#hobbies-checkbox-2",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "HobbiesMusic",
+    "value": "#hobbies-checkbox-3",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "UploadPictureInput",
+    "value": "#uploadPicture",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "CurrentAddressInput",
+    "value": "#currentAddress",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "StateDropdown",
+    "value": "#state",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "CityDropdown",
+    "value": "#city",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "SubmitButton",
+    "value": "#submit",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "ModalDialog",
+    "value": ".model-dialog",
+    "type": "css",
+    "index": 0
+  },
+  {
+    "key": "CloseModalButton",
+    "value": "#closeLargeModal",
+    "type": "css",
+    "index": 0
+  },
+
+
+  { "key": "FirstNameInput", "value": "firstName", "type": "id" },
+  { "key": "LastNameInput", "value": "lastName", "type": "id" },
+  { "key": "EmailInput", "value": "userEmail", "type": "id" },
+  { "key": "MaleGender", "value": "gender-radio-1", "type": "css" },
+  { "key": "FemaleGender", "value": "gender-radio-2", "type": "css" },
+  { "key": "OtherGender", "value": "gender-radio-3", "type": "css" },
+  { "key": "MobileInput", "value": "userNumber", "type": "id" },
+  { "key": "DateInput", "value": "dateOfBirthInput", "type": "id" },
+  { "key": "SubjectsInput", "value": "subjectsInput", "type": "id" },
+  { "key": "SportsHobby", "value": "hobbies-checkbox-1", "type": "css" },
+  { "key": "ReadingHobby", "value": "hobbies-checkbox-2", "type": "css" },
+  { "key": "MusicHobby", "value": "hobbies-checkbox-3", "type": "css" },
+  { "key": "UploadPicture", "value": "uploadPicture", "type": "id" },
+  { "key": "CurrentAddress", "value": "currentAddress", "type": "id" },
+  { "key": "StateDropdown", "value": "state", "type": "css" },
+  { "key": "CityDropdown", "value": "city", "type": "css" },
+  { "key": "SubmitButton", "value": "submit", "type": "id" },
+  { "key": "CloseModalButton", "value": "closeLargeModal", "type": "id" }
+]
+
